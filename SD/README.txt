@@ -1,0 +1,1 @@
+Put the stream.json file onto the SD card root, this file (README.txt) can be skipped.
